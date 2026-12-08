@@ -2,6 +2,8 @@
 
 A small Python job feed. `jobfeed/feed.py` cleans `data/jobs.json` (325 fictional posts) into a fresher-only feed and exposes `search(...)`.
 
+**Live API:** https://job-feed-starter-tvns.onrender.com/jobs?city=Pune&q=analyst. It's on Render's free tier, so the first request after the server sleeps can take about 30 seconds.
+
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
